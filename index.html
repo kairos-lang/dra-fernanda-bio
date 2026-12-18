@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dra. Fernanda Figueiredo</title>
+<meta name="description" content="Dra. Fernanda Figueiredo — Biomédica. Harmonização facial e corporal.">
+<meta name="theme-color" content="#0f1216">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;height:100%}
+  body{font-family:"Inter",-apple-system,BlinkMacSystemFont,sans-serif;color:#fff;background:#07090b;min-height:100svh}
+  .bg{position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,430px);z-index:0;overflow:hidden}
+  .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+  .bg::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(10,13,16,.50) 0%, rgba(10,13,16,.05) 20%, rgba(10,13,16,.28) 46%, rgba(10,13,16,.62) 72%, rgba(10,13,16,.92) 100%)}
+  .wrap{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;
+    padding:calc(env(safe-area-inset-top,0px) + 22px) 20px calc(env(safe-area-inset-bottom,0px) + 22px);
+    max-width:430px;margin:0 auto}
+  .topo{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+  .marca{line-height:1}
+  .marca b{display:block;font-size:1.05rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+  .marca span{display:block;margin-top:6px;font-size:.66rem;font-weight:400;letter-spacing:.26em;text-transform:uppercase;opacity:.82}
+  .menu{display:flex;gap:28px;font-size:.84rem;font-weight:400}
+  .menu ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;text-align:right}
+  .menu a{color:#fff;text-decoration:none;opacity:.86;transition:opacity .2s}
+  .menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+
+  .meio{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:30px 0;
+    transform:translateY(136px) scale(.81)}
+  .bt{width:100%;max-width:330px;display:flex;align-items:center;justify-content:center;gap:9px;
+    min-height:50px;padding:0 20px;border-radius:999px;
+    font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-decoration:none;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    box-shadow:0 10px 30px rgba(0,0,0,.18);transition:transform .18s, background .18s}
+  .bt:hover{background:rgba(255,255,255,.26);transform:translateY(-2px)}
+  .bt svg{width:17px;height:17px;flex:none}
+  .bt-zap{background:#1faa55;border-color:rgba(255,255,255,.55);
+    box-shadow:0 10px 30px rgba(0,0,0,.28), 0 0 0 0 rgba(31,170,85,.55);
+    animation:pulsa 2.1s ease-out infinite}
+  .bt-zap:hover{background:#199a4b}
+  @keyframes pulsa{
+    0%{box-shadow:0 10px 30px rgba(0,0,0,.28), 0 0 0 0 rgba(31,170,85,.55)}
+    70%{box-shadow:0 10px 30px rgba(0,0,0,.28), 0 0 0 18px rgba(31,170,85,0)}
+    100%{box-shadow:0 10px 30px rgba(0,0,0,.28), 0 0 0 0 rgba(31,170,85,0)}}
+  @media (prefers-reduced-motion:reduce){.bt-zap{animation:none}}
+
+  .rodape{border-top:1px solid rgba(255,255,255,.34);padding-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;font-size:.84rem;line-height:1.65}
+  .rodape .dir{text-align:right}
+  .rodape a{color:#fff}
+  .tel{text-decoration:underline;text-underline-offset:4px}
+
+  .topo{flex-direction:column;align-items:flex-start;gap:16px}
+  .menu{gap:22px;font-size:.8rem}
+  .menu ul{text-align:left}
+  .meio{padding:18px 0;gap:10px}
+  .bt{min-height:48px;font-size:.76rem;letter-spacing:.08em}
+  .rodape{flex-direction:column;align-items:flex-start;gap:10px;font-size:.8rem}
+  .rodape .dir{text-align:left}
+
+</style>
+</head>
+<body>
+
+<div class="bg"><img src="fernanda.jpg" alt="Dra. Fernanda Figueiredo"></div>
+
+<div class="wrap">
+  <header class="topo">
+    <div class="marca">
+      <b>Fernanda Figueiredo</b>
+      <span>biomédica</span>
+    </div>
+    <nav class="menu">
+      <ul>
+        <li><a href="https://api.whatsapp.com/send/?phone=5521981392007&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar</a></li>
+        <li><a href="https://editorabellas.com.br/produtos/o-despertar-da-mulher-lider-fernanda-figueiredo-1lx0i/" target="_blank" rel="noopener">Livro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="meio">
+    <a class="bt" href="https://editorabellas.com.br/produtos/o-despertar-da-mulher-lider-fernanda-figueiredo-1lx0i/" target="_blank" rel="noopener">O Despertar da Mulher Líder</a>
+    <a class="bt bt-zap" href="https://api.whatsapp.com/send/?phone=5521981392007&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.33 4.95L2 22l5.3-1.39a9.86 9.86 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.03-.2-.31a8.17 8.17 0 0 1-1.26-4.37c0-4.54 3.69-8.23 8.23-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.23 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.74 2.66 4.22 3.73.59.25 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+      Agende sua consulta
+    </a>
+  </main>
+
+  <footer class="rodape">
+    <div>
+      Harmonização facial e corporal<br>
+      CRBM7 00974
+    </div>
+    <div class="dir">
+      Rio de Janeiro<br>
+      <a class="tel" href="https://api.whatsapp.com/send/?phone=5521981392007&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener">(21) 98139-2007 &rarr;</a>
+    </div>
+  </footer>
+</div>
+
+
+</body>
+</html>
